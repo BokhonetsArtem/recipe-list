@@ -18,12 +18,17 @@ const RecipeList = () => {
   }
   return (
     <div>
-      <h1 style={{ textAlign: "center" }}>СПИСОК РЕЦЕПТОВ</h1>
       <Form />
       <Sort setSortType={setSortType} />
       <ul>
         {sortedRecipes.map((recipe) => {
-          return <RecipeItem key={recipe.id} recipe={recipe} />;
+          return (
+            <RecipeItem
+              key={recipe.id}
+              recipe={recipe}
+              isFavoriteList={false}
+            />
+          );
         })}
       </ul>
     </div>

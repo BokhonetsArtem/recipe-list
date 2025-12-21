@@ -5,7 +5,7 @@ import {
   deleteRecipe,
 } from "../../features/recipes/recipeSlice";
 
-const RecipeItem = ({ recipe }) => {
+const RecipeItem = ({ recipe, isFavoriteList }) => {
   const dispatch = useDispatch();
 
   return (
@@ -29,12 +29,14 @@ const RecipeItem = ({ recipe }) => {
         }}
       >
         {recipe.favorite
-          ? "Этот рецепт у вас в любимых"
+          ? "Удалить рецепт из любимых"
           : "Добавить рецепт в любимые"}
       </button>
-      <button onClick={() => dispatch(deleteRecipe(recipe))}>
-        Удалить рецепт
-      </button>
+      {!isFavoriteList && (
+        <button onClick={() => dispatch(deleteRecipe(recipe))}>
+          Удалить рецепт
+        </button>
+      )}
     </li>
   );
 };
