@@ -1,0 +1,66 @@
+.recipeItem {
+  list-style: none;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  background-color: #fff9f0;
+  border: 1px solid #f0d9c0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.recipeItem h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.recipeItem h3 {
+  margin: 1rem 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.recipeItem ul {
+  padding-left: 1.2rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.recipeItem li {
+  margin-bottom: 0.3rem;
+  color: #444;
+}
+
+.recipeItem button {
+  margin-top: 0.5rem;
+  margin-right: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.recipeItem button:first-of-type {
+  background-color: #ffebc2;
+  color: #b35e00;
+}
+
+.recipeItem button:first-of-type:hover {
+  background-color: #ffd59e;
+}
+
+.recipeItem button:last-of-type {
+  background-color: #ffdede;
+  color: #a50000;
+}
+
+.recipeItem button:last-of-type:hover {
+  background-color: #ffbebe;
+}
